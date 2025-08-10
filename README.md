@@ -1,0 +1,2 @@
+# OPTISTOCK
+supermarket stock management
